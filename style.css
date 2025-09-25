@@ -1,0 +1,65 @@
+/* General Styling */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f7fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #007acc, #00b894);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Card Layout */
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Quiz Section */
+#quiz-container {
+  margin: 15px 0;
+}
+button {
+  background: #007acc;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+button:hover {
+  background: #005f99;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 22px;
+  }
+  .card {
+    margin: 10px;
+    padding: 15px;
+  }
+  button {
+    width: 100%;
+  }
+}
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 18px;
+  }
+  p {
+    font-size: 14px;
+  }
+}
